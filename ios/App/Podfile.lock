@@ -10,9 +10,9 @@ PODS:
   - CapacitorFileTransfer (1.0.5):
     - Capacitor
     - IONFileTransferLib (~> 1.0.1)
-  - CapacitorFileViewer (1.0.4):
+  - CapacitorFileViewer (1.0.5-dev.1):
     - Capacitor
-    - IONFileViewerLib (~> 1.0.1)
+    - IONFileViewerLib (~> 1.0.3)
   - CapacitorHaptics (7.0.1):
     - Capacitor
   - CapacitorKeyboard (7.0.1):
@@ -21,7 +21,7 @@ PODS:
     - Capacitor
   - IONFilesystemLib (1.0.1)
   - IONFileTransferLib (1.0.1)
-  - IONFileViewerLib (1.0.1)
+  - IONFileViewerLib (1.0.3)
 
 DEPENDENCIES:
   - "Capacitor (from `../../node_modules/@capacitor/ios`)"
@@ -66,13 +66,13 @@ SPEC CHECKSUMS:
   CapacitorCordova: 435121e81a2df4d0034f0fb11fcefab5104cfdb5
   CapacitorFilesystem: ac0a386949ed6c295a3dffa129ecd26b881ae5be
   CapacitorFileTransfer: 09488e0326585e02fddda0b4bd9add3afe004272
-  CapacitorFileViewer: fddbffde45ed0cfae15526c617fc9f0d9ba74fb8
+  CapacitorFileViewer: ba949f47524bc36dd5b213278e7cc43c28ebbf9c
   CapacitorHaptics: 70e47470fa1a6bd6338cd102552e3846b7f9a1b3
   CapacitorKeyboard: 969647d0ca2e5c737d7300088e2517aa832434e2
   CapacitorStatusBar: 275cbf2f4dfc00388f519ef80c7ec22edda342c9
   IONFilesystemLib: 89258b8e3e85465da93127d25d7ce37f977e8a6f
   IONFileTransferLib: b268561ab0ba7f386eea228c4986b55ba0146ca9
-  IONFileViewerLib: 9e6b09451afa7705545d4d20e2974b4f1555390c
+  IONFileViewerLib: 574758ebcaa4b1543669b1c9708f1970e1172b29
 
 PODFILE CHECKSUM: 98c2f1abab5cc83901403faa8ea97b0274d40ac1
 
